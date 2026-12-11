@@ -14,3 +14,4 @@ vendor
 /recipes/
 yarn.lock
 /.gitattributes
+patches.lock.json
